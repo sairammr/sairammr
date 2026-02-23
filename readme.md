@@ -3,12 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sairammr&label=Profile%20views&color=0e75b6&style=flat" alt="sairammr" /> </p>
 
-- 🔭 I’m currently working on [Oracle-Bot](https://github.com/Philotheephilix/oracle-bot)
-
-- 🌱 I’m currently learning **React**
-
-- 👯 I’m looking to collaborate on [Cash-ino](https://github.com/sairammr/Cash-ino--Cash-Management-App)
-
 - 📫 How to reach me **sairam1203mr@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
