@@ -1,18 +1,126 @@
-<h1 align="center">Hi 👋, I'm Sairam M R</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sairammr&label=Profile%20views&color=0e75b6&style=flat" alt="sairammr" /> </p>
+<!-- Portrait: scripts/build.py turns img.png into a dot matrix that fills in row by row -->
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.svg">
+<img src="assets/portrait-dark.svg" width="300" alt="Sairam M R, rendered as a dot matrix">
+</picture>
 
-- 📫 How to reach me **sairam1203mr@gmail.com**
+<a href="https://github.com/sairammr">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=560&lines=Sairam+M+R;Lead+Engineer+%40+Tenori+Labs;Voice+AI+%E2%80%A2+Web3+%E2%80%A2+Full+Stack" alt="typing banner">
+</a>
+<br>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sairam1203mr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sairam1203mr" height="30" width="40" /></a>
-</p>
+<a href="https://sairammr.com"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/sairam1203mr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:sairam1203mr@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=sairammr&show_icons=true&locale=en&layout=compact" alt="sairammr" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sairammr&" alt="sairammr" /></p>
+## `~/` whoami
+
+```console
+$ cat about.txt
+```
+
+I'm **Sairam**, a full-stack engineer from Chennai who likes building things more than talking about them.
+
+- Lead Engineer at **[Tenori Labs](https://tenorilabs.ai)**, building real-time voice and video AI agents
+- I also build on-chain: options, cross-chain permissions and pay-per-call data markets
+- Always learning whatever the next problem needs
+
+<br>
+
+<div align="center">
+
+## `~/` toolbox
+
+<img src="https://skillicons.dev/icons?i=ts,py,solidity,swift,dart,react,nextjs,threejs,tailwind,flutter,tauri,fastapi,nodejs,express,flask,mongodb,aws,docker,githubactions,vercel,linux,git&perline=11" alt="tech stack">
+
+<sub>plus Pipecat, WebRTC, Twilio, Asterisk, OpenCV, YOLO, Uniswap, 1inch, Chainlink, NEAR, Hedera, Starknet</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` languages
+
+<!-- Live: main language of each of my repos, refreshed daily -->
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/radar-langs-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/radar-langs-light.svg">
+<img src="assets/radar-langs-dark.svg" width="440" alt="language radar">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` contribution calendar
+
+<img src="assets/metrics.isocalendar.svg" width="90%" alt="3D isometric contribution calendar">
+<br><br>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sairammr/sairammr/snake-output/snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sairammr/sairammr/snake-output/snake.svg">
+<img src="https://raw.githubusercontent.com/sairammr/sairammr/snake-output/snake.svg" width="100%" alt="snake eating the contribution graph">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` the numbers
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/card-stats-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
+<img src="assets/card-stats-dark.svg" width="480" alt="GitHub statistics">
+</picture>
+<br><br>
+<img src="assets/metrics.achievements.svg" width="90%" alt="GitHub achievements">
+
+</div>
+
+---
+
+<div align="center">
+
+## `~/` selected work
+
+<!-- Cards: edit assets/projects.json -->
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/sairammr/voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-voice-agent-light.svg"><img src="assets/card-voice-agent-dark.svg" width="420" alt="voice-agent"></picture></a></td>
+<td width="50%"><a href="https://github.com/sairammr/lam-avatar-sandbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lam-avatar-sandbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lam-avatar-sandbox-light.svg"><img src="assets/card-lam-avatar-sandbox-dark.svg" width="420" alt="lam-avatar-sandbox"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/sairammr/gap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gap-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-gap-light.svg"><img src="assets/card-gap-dark.svg" width="420" alt="gap"></picture></a></td>
+<td width="50%"><a href="https://github.com/sairammr/keel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-keel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-keel-light.svg"><img src="assets/card-keel-dark.svg" width="420" alt="keel"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/sairammr/crosspermit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crosspermit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-crosspermit-light.svg"><img src="assets/card-crosspermit-dark.svg" width="420" alt="crosspermit"></picture></a></td>
+<td width="50%"><a href="https://github.com/sairammr/carpool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-carpool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-carpool-light.svg"><img src="assets/card-carpool-dark.svg" width="420" alt="carpool"></picture></a></td>
+</tr>
+</table>
+
+<sub>
+
+| more | what |
+|---|---|
+| **[ur-p3](https://github.com/sairammr/ur-p3)** | One EIP-712 signature spent across Ethereum, Base and Unichain via Permit3 and Uniswap's Universal Router |
+| **[flappy-pipe](https://github.com/sairammr/flappy-pipe)** | Flappy Bird where the bird is a live price; a NEAR contract prices and settles every pipe |
+| **[StealthGPT](https://github.com/sairammr/StealthGPT)** | Open-source headless ChatGPT API over Selenium |
+
+</sub>
+</div>

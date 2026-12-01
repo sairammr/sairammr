@@ -1,0 +1,57 @@
+{
+  "projects": [
+    {
+      "repo": "voice-agent",
+      "badge": "VOICE AI",
+      "tags": [
+        "Pipecat",
+        "WebRTC"
+      ],
+      "description": "Real-time voice agent (STT, LLM, TTS over WebRTC) you embed on any site with one script tag."
+    },
+    {
+      "repo": "lam-avatar-sandbox",
+      "badge": "VOICE AI",
+      "tags": [
+        "Gaussian splats",
+        "TTS"
+      ],
+      "description": "Talking avatar rendered in the browser, a Gaussian head driven by audio-to-expression from live TTS."
+    },
+    {
+      "repo": "gap",
+      "badge": "WEB3",
+      "tags": [
+        "1inch SwapVM",
+        "Aqua"
+      ],
+      "description": "Fully collateralised options on tokenized stocks, traded as 1inch SwapVM orders backed by Aqua."
+    },
+    {
+      "repo": "keel",
+      "badge": "ETHONLINE 2026",
+      "tags": [
+        "Chainlink CRE"
+      ],
+      "description": "Liquidation protection with verifiable secrecy, built on Chainlink's Runtime Environment."
+    },
+    {
+      "repo": "crosspermit",
+      "badge": "WEB3",
+      "tags": [
+        "EIP-712",
+        "Permit3"
+      ],
+      "description": "One signature, every chain: a cross-chain permission layer with a one-click relayer."
+    },
+    {
+      "repo": "carpool",
+      "badge": "ETHONLINE 2026",
+      "tags": [
+        "Hedera",
+        "x402"
+      ],
+      "description": "Pricing middleware that sells the same data answer at two honest prices, settled per call on Hedera over x402."
+    }
+  ]
+}
