@@ -5,7 +5,7 @@
 
 The portrait comes from img.png; projects from assets/projects.json.
 """
-import json, math, os, subprocess, sys, urllib.request
+import datetime as dt, json, math, os, subprocess, sys, urllib.error, urllib.request
 from html import escape
 
 USER = "sairammr"
@@ -55,10 +55,26 @@ def portrait(cols=96, cell=10):
 
 
 # --------------------------------------------------------------------------- github data
+TOKEN = os.environ.get("GITHUB_TOKEN") or subprocess.run(["gh", "auth", "token"], capture_output=True, text=True).stdout.strip()
+
+
+def rest(path):
+    req = urllib.request.Request(f"https://api.github.com/{path}", headers={"Authorization": f"bearer {TOKEN}"})
+    for attempt in range(3):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=30))
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404, 409):  # no access, gone, or an empty repo
+                return []
+            raise
+        except OSError:  # dropped connection; GitHub does this on long runs
+            if attempt == 2:
+                raise
+
+
 def gql(query):
-    token = os.environ.get("GITHUB_TOKEN") or subprocess.run(["gh", "auth", "token"], capture_output=True, text=True).stdout.strip()
     req = urllib.request.Request("https://api.github.com/graphql", json.dumps({"query": query}).encode(),
-                                 {"Authorization": f"bearer {token}", "Content-Type": "application/json"})
+                                 {"Authorization": f"bearer {TOKEN}", "Content-Type": "application/json"})
     data = json.load(urllib.request.urlopen(req))
     if "errors" in data:
         sys.exit(data["errors"])
@@ -125,7 +141,9 @@ STAR = "M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3
 def repo_cards(user):
     repos = {r["name"]: r for r in user["repositories"]["nodes"]}
     for p in json.load(open(f"{A}/projects.json"))["projects"]:
-        r = repos[p["repo"]]
+        r = repos.get(p["repo"])
+        if not r:  # token cannot see it (private repo, Actions token): keep the last card
+            continue
         lang = r["primaryLanguage"] or {"name": "", "color": "#8b949e"}
         lines = wrap(p.get("description") or r["description"] or "", 58)[:2]
         tags = "  ".join(p.get("tags", []))
@@ -141,6 +159,59 @@ def repo_cards(user):
             if r["stargazerCount"]:
                 s.append(f'<path transform="translate(120,110) scale(.75)" fill="{c["muted"]}" d="{STAR}"/><text x="135" y="121" font-size="11" fill="{c["muted"]}">{r["stargazerCount"]}</text>')
             write(f"card-{p['repo']}-{theme}.svg", "".join(s) + "</svg>")
+
+
+# --------------------------------------------------------------------------- calendar
+def calendar():
+    """GitHub's own graph shows 0 for this account, so count commits ourselves:
+    every repo I own or reach through an org, default branch, authored by me, last 53 weeks."""
+    today = dt.date.today()
+    start = today - dt.timedelta(days=today.weekday() + 1 + 52 * 7)  # a Sunday, 53 columns back
+    counts = {}
+    page = 1
+    while repos := rest(f"user/repos?affiliation=owner,collaborator,organization_member&per_page=100&page={page}"):
+        for repo in repos:
+            if repo["fork"] or repo["pushed_at"][:10] < start.isoformat():
+                continue
+            cpage = 1
+            while commits := rest(f"repos/{repo['full_name']}/commits?author={USER}&since={start}T00:00:00Z&per_page=100&page={cpage}"):
+                for c in commits:
+                    d = c["commit"]["author"]["date"][:10]
+                    counts[d] = counts.get(d, 0) + 1
+                cpage += 1
+        page += 1
+    total, busiest = sum(counts.values()), max(counts.values(), default=1)
+    days = (today - start).days + 1
+    cell, gap, left, top = 12, 3, 34, 58
+    w = left + 53 * (cell + gap) + 16
+    h = top + 7 * (cell + gap) + 34
+    levels = {"dark": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
+              "light": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]}
+    for theme, c in THEMES.items():
+        s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="{FONT}" role="img" aria-label="{total} commits in the last year">',
+             f'<style>@keyframes in{{from{{opacity:0}}to{{opacity:1}}}}rect.d{{animation:in .4s ease-out both}}</style>',
+             f'<rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="12" fill="{c["bg"]}" stroke="{c["border"]}"/>',
+             f'<text x="{left}" y="32" font-size="15" font-weight="700" fill="{c["accent"]}">{total:,} commits in the last year</text>']
+        month, last = None, -9
+        for i in range(days):
+            d = start + dt.timedelta(days=i)
+            col, row = divmod(i, 7)
+            n = counts.get(d.isoformat(), 0)
+            lvl = 0 if not n else min(4, 1 + int(3 * n / busiest + 0.5))
+            x, y = left + col * (cell + gap), top + row * (cell + gap)
+            if row == 0 and d.month != month:
+                month = d.month
+                if col < 52 and col - last >= 3:
+                    last = col
+                    s.append(f'<text x="{x}" y="{top - 8}" font-size="10" fill="{c["muted"]}">{d:%b}</text>')
+            s.append(f'<rect class="d" style="animation-delay:{col * 0.02:.2f}s" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" fill="{levels[theme][lvl]}"><title>{n} on {d}</title></rect>')
+        for row, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+            s.append(f'<text x="{left - 6}" y="{top + row * (cell + gap) + 10}" text-anchor="end" font-size="10" fill="{c["muted"]}">{name}</text>')
+        lx = w - 16 - 5 * (cell + gap) - 70
+        s.append(f'<text x="{lx}" y="{h - 14}" font-size="10" fill="{c["muted"]}">Less</text>')
+        s += [f'<rect x="{lx + 28 + k * (cell + gap)}" y="{h - 24}" width="{cell}" height="{cell}" rx="2.5" fill="{levels[theme][k]}"/>' for k in range(5)]
+        s.append(f'<text x="{lx + 32 + 5 * (cell + gap)}" y="{h - 14}" font-size="10" fill="{c["muted"]}">More</text>')
+        write(f"calendar-{theme}.svg", "".join(s) + "</svg>")
 
 
 def stats_card(user):
@@ -169,3 +240,6 @@ if __name__ == "__main__":
     lang_radar(user)
     repo_cards(user)
     stats_card(user)
+    # The Actions token only sees public repos, which would shrink the calendar. Needs a PAT (METRICS_TOKEN).
+    if (rest("user") or {}).get("login") == USER:
+        calendar()

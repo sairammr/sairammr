@@ -10,15 +10,6 @@
       "description": "Real-time voice agent (STT, LLM, TTS over WebRTC) you embed on any site with one script tag."
     },
     {
-      "repo": "lam-avatar-sandbox",
-      "badge": "VOICE AI",
-      "tags": [
-        "Gaussian splats",
-        "TTS"
-      ],
-      "description": "Talking avatar rendered in the browser, a Gaussian head driven by audio-to-expression from live TTS."
-    },
-    {
       "repo": "gap",
       "badge": "WEB3",
       "tags": [
@@ -26,14 +17,6 @@
         "Aqua"
       ],
       "description": "Fully collateralised options on tokenized stocks, traded as 1inch SwapVM orders backed by Aqua."
-    },
-    {
-      "repo": "keel",
-      "badge": "ETHONLINE 2026",
-      "tags": [
-        "Chainlink CRE"
-      ],
-      "description": "Liquidation protection with verifiable secrecy, built on Chainlink's Runtime Environment."
     },
     {
       "repo": "crosspermit",
@@ -45,13 +28,28 @@
       "description": "One signature, every chain: a cross-chain permission layer with a one-click relayer."
     },
     {
-      "repo": "carpool",
-      "badge": "ETHONLINE 2026",
+      "repo": "flappy-pipe",
+      "badge": "WEB3",
       "tags": [
-        "Hedera",
-        "x402"
+        "NEAR"
       ],
-      "description": "Pricing middleware that sells the same data answer at two honest prices, settled per call on Hedera over x402."
+      "description": "Flappy Bird where the bird is a live on-chain price. A NEAR contract prices and settles every pipe."
+    },
+    {
+      "repo": "StealthGPT",
+      "badge": "OPEN SOURCE",
+      "tags": [
+        "Selenium"
+      ],
+      "description": "Free, open-source API for headless ChatGPT access over Selenium."
+    },
+    {
+      "repo": "steady",
+      "badge": "COMPUTER VISION",
+      "tags": [
+        "SmartSpectra"
+      ],
+      "description": "Your breathing moves the crosshair. Webcam breath-timing trainer for shooters."
     }
   ]
 }

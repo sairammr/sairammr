@@ -63,13 +63,11 @@ Full-stack engineer with hands-on experience building and shipping products acro
 
 ## `~/` contribution calendar
 
-<img src="assets/metrics.isocalendar.svg" width="90%" alt="3D isometric contribution calendar">
-<br><br>
-
+<!-- Counted by scripts/build.py from my commits across every repo, private ones included -->
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sairammr/sairammr/snake-output/snake-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sairammr/sairammr/snake-output/snake.svg">
-<img src="https://raw.githubusercontent.com/sairammr/sairammr/snake-output/snake.svg" width="100%" alt="snake eating the contribution graph">
+<source media="(prefers-color-scheme: dark)" srcset="assets/calendar-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/calendar-light.svg">
+<img src="assets/calendar-dark.svg" width="100%" alt="commit calendar">
 </picture>
 
 </div>
@@ -85,8 +83,6 @@ Full-stack engineer with hands-on experience building and shipping products acro
 <source media="(prefers-color-scheme: light)" srcset="assets/card-stats-light.svg">
 <img src="assets/card-stats-dark.svg" width="480" alt="GitHub statistics">
 </picture>
-<br><br>
-<img src="assets/metrics.achievements.svg" width="90%" alt="GitHub achievements">
 
 </div>
 
@@ -100,25 +96,15 @@ Full-stack engineer with hands-on experience building and shipping products acro
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/sairammr/voice-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-voice-agent-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-voice-agent-light.svg"><img src="assets/card-voice-agent-dark.svg" width="420" alt="voice-agent"></picture></a></td>
-<td width="50%"><a href="https://github.com/sairammr/lam-avatar-sandbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lam-avatar-sandbox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-lam-avatar-sandbox-light.svg"><img src="assets/card-lam-avatar-sandbox-dark.svg" width="420" alt="lam-avatar-sandbox"></picture></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://github.com/sairammr/gap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gap-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-gap-light.svg"><img src="assets/card-gap-dark.svg" width="420" alt="gap"></picture></a></td>
-<td width="50%"><a href="https://github.com/sairammr/keel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-keel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-keel-light.svg"><img src="assets/card-keel-dark.svg" width="420" alt="keel"></picture></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/sairammr/crosspermit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crosspermit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-crosspermit-light.svg"><img src="assets/card-crosspermit-dark.svg" width="420" alt="crosspermit"></picture></a></td>
-<td width="50%"><a href="https://github.com/sairammr/carpool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-carpool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-carpool-light.svg"><img src="assets/card-carpool-dark.svg" width="420" alt="carpool"></picture></a></td>
+<td width="50%"><a href="https://github.com/sairammr/flappy-pipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flappy-pipe-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-flappy-pipe-light.svg"><img src="assets/card-flappy-pipe-dark.svg" width="420" alt="flappy-pipe"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/sairammr/StealthGPT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-StealthGPT-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-StealthGPT-light.svg"><img src="assets/card-StealthGPT-dark.svg" width="420" alt="StealthGPT"></picture></a></td>
+<td width="50%"><a href="https://github.com/sairammr/steady"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-steady-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-steady-light.svg"><img src="assets/card-steady-dark.svg" width="420" alt="steady"></picture></a></td>
 </tr>
 </table>
-
-<sub>
-
-| more | what |
-|---|---|
-| **[ur-p3](https://github.com/sairammr/ur-p3)** | One EIP-712 signature spent across Ethereum, Base and Unichain via Permit3 and Uniswap's Universal Router |
-| **[flappy-pipe](https://github.com/sairammr/flappy-pipe)** | Flappy Bird where the bird is a live price; a NEAR contract prices and settles every pipe |
-| **[StealthGPT](https://github.com/sairammr/StealthGPT)** | Open-source headless ChatGPT API over Selenium |
-
-</sub>
 </div>
