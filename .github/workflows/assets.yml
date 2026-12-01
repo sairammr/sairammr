@@ -11,6 +11,9 @@ on:
 permissions:
   contents: write
 
+env:
+  HAS_PAT: ${{ secrets.METRICS_TOKEN != '' }}
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,7 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - run: python scripts/build.py
+      - if: ${{ env.HAS_PAT == 'true' }}
+        run: python scripts/build.py
         env:
           # METRICS_TOKEN (a PAT) also refreshes the commit calendar and private-repo cards
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}

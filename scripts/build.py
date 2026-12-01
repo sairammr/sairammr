@@ -236,10 +236,12 @@ if __name__ == "__main__":
     portrait()
     if "--portrait" in sys.argv:
         sys.exit()
+    # The default Actions token sees only public repos and none of my PRs or followers,
+    # so it would overwrite every card with smaller numbers. Refresh only with my own token (METRICS_TOKEN).
+    if (rest("user") or {}).get("login") != USER:
+        sys.exit("not running as sairammr; add the METRICS_TOKEN secret to refresh cards")
     user = fetch()
     lang_radar(user)
     repo_cards(user)
     stats_card(user)
-    # The Actions token only sees public repos, which would shrink the calendar. Needs a PAT (METRICS_TOKEN).
-    if (rest("user") or {}).get("login") == USER:
-        calendar()
+    calendar()
