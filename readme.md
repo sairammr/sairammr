@@ -26,11 +26,9 @@
 $ cat about.txt
 ```
 
-I'm **Sairam**, a full-stack engineer from Chennai who likes building things more than talking about them.
+Hey, I'm **Sairam**, a full-stack engineer from Chennai who likes building things more than talking about them.
 
-- Lead Engineer at **[Tenori Labs](https://tenorilabs.ai)**, building real-time voice and video AI agents
-- I also build on-chain: options, cross-chain permissions and pay-per-call data markets
-- Always learning whatever the next problem needs
+Full-stack engineer with hands-on experience building and shipping products across web, mobile and voice AI. Quick to learn new tools and domains | Lead engineer at Tenori Labs, building real-time voice agents with Arca | Previously a software engineering intern at Mr. Cooper (now Rocket) | 30+ hackathon wins across Web3 and blockchain
 
 <br>
 
